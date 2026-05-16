@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Everybody’s Doing It! Vocabulary Trainer</title>
+  <meta name="theme-color" content="#121212" />
+  <link rel="manifest" href="manifest.json" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <main class="app">
+    <header class="topbar">
+      <div>
+        <p class="unit">Impact 3 · Unit 3</p>
+        <h1>Everybody’s Doing It!</h1>
+      </div>
+      <button id="homeBtn" class="ghost hidden">Menu</button>
+    </header>
+
+    <section id="menu" class="menu">
+      <button class="mode-card" data-task="translate">
+        <span>1</span><strong>Translate the word</strong><small>English ↔ German with articles</small>
+      </button>
+      <button class="mode-card" data-task="explain">
+        <span>2</span><strong>Word explanation</strong><small>Definition ↔ word</small>
+      </button>
+      <button class="mode-card" data-task="gap">
+        <span>3</span><strong>Complete the sentence</strong><small>Gap sentence ↔ correct word</small>
+      </button>
+    </section>
+
+    <section id="trainer" class="trainer hidden">
+      <div class="controls">
+        <div id="directionWrap" class="segmented"></div>
+        <button id="shuffleBtn" class="small">Mix cards</button>
+      </div>
+
+      <div class="progress-info">
+        <span id="counter">1 / 1</span>
+        <span id="taskTitle"></span>
+      </div>
+      <div class="progress"><div id="bar"></div></div>
+
+      <article id="card" class="card" tabindex="0" aria-label="Flashcard. Tap to flip.">
+        <div class="card-inner">
+          <div class="face front">
+            <p class="label" id="frontLabel"></p>
+            <div class="content" id="frontText"></div>
+          </div>
+          <div class="face back">
+            <p class="label" id="backLabel"></p>
+            <div class="content" id="backText"></div>
+          </div>
+        </div>
+      </article>
+
+      <div class="nav">
+        <button id="prevBtn">← Back</button>
+        <button id="flipBtn">Show answer</button>
+        <button id="nextBtn">Next →</button>
+      </div>
+    </section>
+  </main>
+  <script src="app.js"></script>
+</body>
+</html>
